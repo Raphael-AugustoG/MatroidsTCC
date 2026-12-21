@@ -1,13 +1,13 @@
 Grobner = (R,I) ->(
 	-- I is an ideal in ring R.
 	G := gens gb I;
-	print fltten entries G;
+	print flatten entries G;
 	G
 	);
 
 --teste
-n= 5
+n = 2;
 R = QQ[x_1..x_n];
-I = apply(subsets(5,2), S -> det M_S);
-Grobner(R,I)
+I = ideal(x_1-x_2^2, x_1*x_2);
+Grobner(R,I);
 
